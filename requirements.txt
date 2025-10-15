@@ -1,0 +1,25 @@
+# Core Voice & Audio
+SpeechRecognition==3.10.0
+pyaudio==0.2.14
+sounddevice
+wavio
+librosa
+numpy
+
+# Machine Learning for biometric verification
+scikit-learn
+joblib
+
+# NLP / AI Command Parsing
+spacy
+#python -m spacy download en_core_web_sm
+
+# GUI
+tkintertable
+
+# Misc Utilities
+pyautogui
+pygetwindow
+pyperclip
+psutil
+pywin32
